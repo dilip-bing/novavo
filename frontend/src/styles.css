@@ -1,0 +1,241 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #08182c;
+  color: #ffffff;
+}
+
+.app-root {
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.subtext {
+  margin: 0.25rem 0 0;
+  color: #c8d3e1;
+}
+
+.connection-pill {
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-critical {
+  background: #b91c1c;
+}
+
+.status-urgent {
+  background: #c2410c;
+}
+
+.status-standard {
+  background: #15803d;
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1rem;
+}
+
+.sidebar,
+.main-panel,
+.camera-panel,
+.triage-panel,
+.history-item {
+  background: #0f2740;
+  border: 1px solid #1f3b57;
+  border-radius: 14px;
+}
+
+.sidebar {
+  padding: 1rem;
+  max-height: calc(100vh - 130px);
+  overflow: auto;
+}
+
+.history-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.history-item {
+  padding: 0.75rem;
+}
+
+.history-item p {
+  margin: 0.45rem 0 0;
+  color: #d3deea;
+  font-size: 0.92rem;
+}
+
+.history-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.history-level {
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.level-critical {
+  background: #b91c1c;
+}
+
+.level-urgent {
+  background: #c2410c;
+}
+
+.level-standard {
+  background: #15803d;
+}
+
+.history-time {
+  color: #9fb1c8;
+  font-size: 0.78rem;
+}
+
+.main-panel {
+  padding: 1rem;
+}
+
+.controls-row {
+  margin-bottom: 1rem;
+}
+
+.mic-button {
+  width: 180px;
+  height: 64px;
+  border: none;
+  border-radius: 999px;
+  background: #1d4ed8;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mic-button.active {
+  background: #dc2626;
+}
+
+.mic-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.panels-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.camera-panel,
+.triage-panel {
+  padding: 1rem;
+}
+
+.camera-video {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  background: #0b1020;
+  object-fit: cover;
+}
+
+.hidden-canvas {
+  display: none;
+}
+
+.triage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.request-button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  color: #fff;
+  background: #2563eb;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.request-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.urgency-badge {
+  margin-top: 0.8rem;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.urgency-critical {
+  background: #b91c1c;
+}
+
+.urgency-urgent {
+  background: #c2410c;
+}
+
+.urgency-standard {
+  background: #15803d;
+}
+
+.triage-section h4 {
+  margin-bottom: 0.45rem;
+}
+
+.triage-section p,
+.triage-section li {
+  color: #d3deea;
+}
+
+@media (max-width: 1100px) {
+  .layout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    max-height: none;
+  }
+
+  .panels-row {
+    grid-template-columns: 1fr;
+  }
+}
